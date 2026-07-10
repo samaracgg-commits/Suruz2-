@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --color-brand-red: #D90429;
+  --color-brand-yellow: #F7B500;
+  --color-bg-base: #0B0B0B;
+  --color-bg-card: #1A1A1A;
+  --color-border-dark: #2D2D2D;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: #e5e2e1;
+  font-family: var(--font-montserrat);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d2d2d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d3d3d;
+}
+
+/* LIGHT MODE ENHANCEMENTS */
+
+html.light,
+body.light {
+  background-color: #F8F9FA !important;
+  color: #1F2937 !important;
+}
+
+/* Base backgrounds override */
+.light .bg-\[\#0a0a0a\],
+.light .bg-\[\#0b0b0b\],
+.light .bg-\[\#0c0c0c\],
+.light .bg-\[\#0e0e0e\],
+.light .bg-\[\#111111\],
+.light .bg-\[\#121212\],
+.light .bg-\[\#151515\],
+.light .bg-\[\#1a1a1a\],
+.light .bg-\[\#1e1e1e\],
+.light .bg-\[\#0d0d0d\],
+.light .bg-black {
+  background-color: #FFFFFF !important;
+}
+
+/* Modals & Dialog overlays */
+.light .bg-[#141414],
+.light .bg-\[\#141414\],
+.light .bg-[#121212],
+.light .bg-\[\#121212\] {
+  background-color: #FFFFFF !important;
+  color: #1F2937 !important;
+}
+
+.light .bg-black\/90,
+.light .bg-black\/85,
+.light .bg-black\/80,
+.light .bg-black\/60 {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Section alternate backgrounds for high rhythm and beautiful design */
+.light section#sobre-mi,
+.light section#libreria,
+.light div#contacto .py-24,
+.light .bg-\[\#1a1a1a\],
+.light .bg-[#1a1a1a] {
+  background-color: #F3F4F6 !important;
+}
+
+/* Card element overrides to make them pop against alternate background */
+.light section#sobre-mi .bg-\[\#151515\],
+.light section#servicios .bg-\[\#121212\],
+.light section#libreria .bg-\[\#121212\],
+.light section#libreria .border-brand-red\/10,
+.light section#testimonios .bg-\[\#121212\],
+.light div#contacto .bg-\[\#121212\] {
+  background-color: #FFFFFF !important;
+  border-color: #E5E7EB !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* Interactive select and option overrides */
+.light select option {
+  background-color: #FFFFFF !important;
+  color: #1F2937 !important;
+}
+
+/* Border overrides */
+.light .border-\[\#1c1c1c\],
+.light .border-\[\#2d2d2d\],
+.light .border-\[\#2a2a2a\],
+.light .border-\[\#232323\],
+.light .border-\[\#252525\],
+.light .border-gray-800 {
+  border-color: #E5E7EB !important;
+}
+
+/* General Text Overrides */
+.light .text-white,
+.light .text-white\/95,
+.light .text-white\/90,
+.light .text-white\/80 {
+  color: #111827 !important; /* text-gray-900 */
+}
+
+.light .text-[#e5e2e1],
+.light .text-gray-100,
+.light .text-gray-200 {
+  color: #1F2937 !important; /* text-gray-800 */
+}
+
+.light .text-gray-300 {
+  color: #374151 !important; /* text-gray-700 */
+}
+
+.light .text-gray-400 {
+  color: #4B5563 !important; /* text-gray-600 */
+}
+
+.light .text-gray-500 {
+  color: #6B7280 !important; /* text-gray-500 */
+}
+
+/* Ensure red/yellow highlights keep high contrast and beautiful hues */
+.light .text-brand-yellow {
+  color: #D97706 !important; /* amber-600 */
+}
+
+.light .text-brand-red {
+  color: #D90429 !important;
+}
+
+/* Ensure brand-colored elements retain white text for readability */
+.light .bg-brand-red,
+.light .bg-brand-red *,
+.light button.bg-brand-red,
+.light button.bg-brand-red *,
+.light .bg-brand-yellow,
+.light .bg-brand-yellow *,
+.light button.bg-brand-yellow,
+.light button.bg-brand-yellow * {
+  color: #FFFFFF !important;
+}
+
+/* Contact banner white text override */
+.light div#contacto .bg-brand-red h2,
+.light div#contacto .bg-brand-red p {
+  color: #FFFFFF !important;
+}
+
+/* Workout progress bar color fix */
+.light .bg-gradient-to-r {
+  background-image: linear-gradient(to right, #D90429, #F7B500) !important;
+}
+
+/* Input elements in light mode */
+.light input,
+.light select,
+.light textarea {
+  background-color: #FFFFFF !important;
+  color: #111827 !important;
+  border-color: #D1D5DB !important;
+}
+
+.light input::placeholder,
+.light textarea::placeholder {
+  color: #9CA3AF !important;
+}
+
+.light input:focus,
+.light select:focus,
+.light textarea:focus {
+  border-color: #D90429 !important;
+}
+
+/* Nav Link hover colors for Light Mode */
+.light nav button.text-gray-400:hover,
+.light #theme-toggle-desktop:hover,
+.light #theme-toggle-mobile:hover,
+.light .hover\:text-white:hover {
+  color: #111827 !important;
+}
+
+/* Light Mode Custom Scrollbars */
+.light ::-webkit-scrollbar-track {
+  background: #F3F4F6 !important;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: #D1D5DB !important;
+}
+.light ::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF !important;
+}
+
+
